@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://www.sapeco.com.ar/sitemap.xml
+Sitemap: https://sapeco.com.ar/sitemap.xml
 
 # Crawl-delay
 Crawl-delay: 10

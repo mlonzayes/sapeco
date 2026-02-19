@@ -99,6 +99,21 @@ const sapecoData = {
             ]
         },
         {
+            "id": "verona-lonja",
+            "nombre": "Verona - La Lonja",
+            "slug": "verona-lonja",
+            "ubicacion": "Buenos Aires",
+            "periodo": "2025 - Actualidad",
+            "año_inicio": 2025,
+            "año_fin": null,
+            "en_curso": true,
+            "imagen_principal": "images/proyectos/verona_lonja.jpg",
+            "imagenes": [],
+            "trabajos": [
+                { "tipo": "Infraestructura integral", "cantidad": null, "detalle": [] }
+            ]
+        },
+        {
             "id": "fincas-don-victor",
             "nombre": "Fincas Don Victor",
             "slug": "fincas-don-victor",
@@ -189,7 +204,7 @@ const sapecoData = {
         },
         {
             "id": "greenville-media-tension",
-            "nombre": "Greenville - Media Tensión",
+            "nombre": "Greenville",
             "slug": "greenville-media-tension",
             "ubicacion": "Berazategui",
             "periodo": "2019-2020",
@@ -268,7 +283,8 @@ const sapecoData = {
                 { "tipo": "Agua Potable", "cantidad": null, "detalle": [] },
                 { "tipo": "Red de Cloaca", "cantidad": null, "detalle": [] }
             ]
-        }
+        },
+
     ],
     "equipamiento": {
         "equipo_zanjeo": [
@@ -505,9 +521,16 @@ function renderObras(filter = 'all') {
                 <span class="obra-location">${obra.ubicacion}</span>
                 <h3 class="obra-title">${obra.nombre}</h3>
                 <p class="obra-period">${obra.periodo}</p>
-                <p class="obra-description">
-                    ${obra.trabajos.map(t => t.tipo).slice(0, 2).join(' • ')}
-                </p>
+                <div style="display: flex; flex-direction: column; justify-content: space-between; flex-grow: 1;">
+                    <p class="obra-description" style="margin-bottom: 0;">
+                        ${obra.trabajos.map(t => t.tipo).slice(0, 2).join(' • ')}
+                    </p>
+                    <div style="text-align: right; margin-top: auto;">
+                        <span style="font-size: 0.85rem; font-weight: 600; color: var(--primary, #001f3f); border-bottom: 1px solid var(--primary, #001f3f); cursor: pointer; display: inline-flex; align-items: center; gap: 0.25rem;">
+                            Ver detalle <span class="material-symbols-outlined" style="font-size: 1rem;">arrow_forward</span>
+                        </span>
+                    </div>
+                </div>
             </div>
         </div>
     `).join('');
