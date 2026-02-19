@@ -10,41 +10,19 @@
         <priority>1.0</priority>
         <image:image>
             <image:loc>https://sapeco.com.ar/images/logo.png</image:loc>
-            <image:title>Sapeco S.A. Logo</image:title>
-            <image:caption>Empresa Sapeco Argentina líder en obras públicas y montajes industriales</image:caption>
+            <image:title>Sapeco S.A. - Obras Públicas y Montajes Industriales</image:title>
+            <image:caption>Empresa argentina líder en obras públicas, montajes industriales y construcción</image:caption>
         </image:image>
     </url>
 
-    <!-- Sección Servicios -->
+    <!-- Galería -->
     <url>
-        <loc>https://sapeco.com.ar/#servicios</loc>
-        <lastmod>2026-02-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Sección Proyectos -->
-    <url>
-        <loc>https://sapeco.com.ar/#proyectos</loc>
+        <loc>https://sapeco.com.ar/galeria.html</loc>
         <lastmod>2026-02-19</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Sección Nosotros -->
-    <url>
-        <loc>https://sapeco.com.ar/#nosotros</loc>
-        <lastmod>2026-02-19</lastmod>
-        <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
-    <!-- Sección Contacto -->
-    <url>
-        <loc>https://sapeco.com.ar/#contacto</loc>
-        <lastmod>2026-02-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
+
 
 </urlset>

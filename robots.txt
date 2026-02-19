@@ -1,13 +1,106 @@
+# ============================================
+# robots.txt - Sapeco S.A.
+# https://sapeco.com.ar
+# ============================================
+
+# Reglas generales
 User-agent: *
 Allow: /
+Disallow: /.git/
+Disallow: /.github/
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /assets/
+
+# Bing Search
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 5
+
+# Yandex
+User-agent: Yandex
+Allow: /
+Crawl-delay: 10
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Baidu
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 10
+
+# Yahoo
+User-agent: Slurp
+Allow: /
+Crawl-delay: 10
+
+# ============================================
+# AI / LLM Bots - PERMITIDOS
+# ============================================
+
+# OpenAI (ChatGPT)
+User-agent: GPTBot
+Allow: /
+
+# Google AI (Gemini)
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic (Claude)
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Meta AI
+User-agent: FacebookBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl (usado por muchos LLMs para entrenamiento)
+User-agent: CCBot
+Allow: /
+
+# ============================================
+# Bloquear bots de scraping no deseado
+# ============================================
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
 
 # Sitemap
 Sitemap: https://sapeco.com.ar/sitemap.xml
-
-# Crawl-delay
-Crawl-delay: 10
-
-# Disallow
-Disallow: /cgi-bin/
-Disallow: /tmp/
-Disallow: /private/
