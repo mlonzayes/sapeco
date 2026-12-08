@@ -1,416 +1,613 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 
 <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
-        name="viewport" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-    <!-- SEO Meta Tags -->
-    <title>Sapeco SA Argentina - Obras Públicas y Montajes Industriales | +30 Años de Experiencia</title>
+    <!-- SEO -->
+    <title>Redes de agua, cloaca y gas en Buenos Aires | Sapeco S.A.</title>
     <meta name="description"
-        content="Empresa líder en obras públicas y montajes industriales en Argentina con más de 30 años de experiencia. Sapeco SA especialistas en redes de agua, cloaca, gas, electricidad y obras civiles en Buenos Aires y zona sur." />
-    <meta name="keywords"
-        content="Sapeco SA, Sapeco Argentina, obras públicas, montajes industriales, redes de agua, redes cloacales, gas natural, obras civiles, infraestructura, Berazategui, Hudson, Buenos Aires, zona sur, Argentina" />
-    <meta name="author" content="Sapeco S.A." />
-    <meta name="robots" content="index, follow" />
-    <meta name="language" content="Spanish" />
+        content="Sapeco S.A. ejecuta redes de agua, cloaca, gas, pluviales y eléctricas en Buenos Aires desde 1994. Obras públicas y en barrios privados. Pedí tu cotización." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://sapeco.com.ar/" />
+    <meta name="theme-color" content="#050840" />
     <meta name="geo.region" content="AR-B" />
     <meta name="geo.placename" content="Wilde, Buenos Aires" />
-    <meta name="geo.position" content="-34.7;-58.3" />
 
-    <!-- Open Graph / Facebook / WhatsApp -->
+    <!-- Open Graph / WhatsApp / LinkedIn -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sapeco.com.ar/" />
-    <meta property="og:title" content="Sapeco SA Argentina - Obras Públicas y Montajes Industriales" />
+    <meta property="og:title" content="Sapeco S.A. | Obras de infraestructura y redes de servicios" />
     <meta property="og:description"
-        content="Sapeco SA. Más de 30 años de experiencia en obras públicas y privadas en Argentina. Especialistas en redes de agua, cloaca, gas, electricidad y obras civiles en Buenos Aires." />
-    <meta property="og:image" content="https://sapeco.com.ar/images/logo.png" />
+        content="Más de 30 años ejecutando redes de agua, cloaca, gas y electricidad en Buenos Aires y zona sur." />
+    <meta property="og:image" content="https://sapeco.com.ar/images/og-sapeco.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vista aérea de un barrio con infraestructura de redes en Buenos Aires" />
     <meta property="og:site_name" content="Sapeco S.A." />
     <meta property="og:locale" content="es_AR" />
-
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://sapeco.com.ar/" />
-    <meta name="twitter:title" content="Sapeco SA Argentina - Obras Públicas y Montajes Industriales" />
-    <meta name="twitter:description"
-        content="Sapeco SA Argentina. Más de 30 años de experiencia en obras públicas y privadas. Especialistas en infraestructura crítica." />
-    <meta name="twitter:image" content="https://sapeco.com.ar/images/logo.png" />
 
-    <!-- WhatsApp específico -->
-    <meta property="og:image:alt" content="Sapeco S.A. - Logo" />
-    <meta property="og:image:type" content="image/png" />
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://sapeco.com.ar/" />
-
-    <!-- Favicon -->
+    <!-- Iconos -->
     <link rel="icon" type="image/x-icon" href="images/icono.ico" />
-    <link rel="shortcut icon" type="image/x-icon" href="images/icono.ico" />
     <link rel="apple-touch-icon" href="images/logo.png" />
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
-        rel="stylesheet" />
+    <!-- Rendimiento: precarga de la imagen principal (LCP) -->
+    <link rel="preload" as="image" href="images/hero/hero-nordelta-poster.webp"
+        imagesrcset="images/hero/hero-nordelta-poster-768.webp 768w, images/hero/hero-nordelta-poster.webp 1280w"
+        imagesizes="100vw" fetchpriority="high" />
 
-    <!-- Styles -->
+    <!-- Fuentes (solo los pesos e íconos que se usan) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" /></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward,award_star,bolt,call,chevron_left,chevron_right,close,construction,engineering,home,local_fire_department,location_on,mail,menu,phone,plumbing,safety_check,verified,water,water_drop&display=block" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward,award_star,bolt,call,chevron_left,chevron_right,close,construction,engineering,home,local_fire_department,location_on,mail,menu,phone,plumbing,safety_check,verified,water,water_drop&display=block" /></noscript>
+
     <link rel="stylesheet" href="styles.css" />
 
-    <!-- Structured Data / Schema.org for Google -->
+    <!-- Datos estructurados -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Sapeco S.A.",
-        "description": "Empresa Sapeco Argentina líder en obras públicas y montajes industriales con más de 30 años de experiencia",
-        "url": "https://sapeco.com.ar/",
-        "logo": "https://sapeco.com.ar/images/logo.png",
-        "image": "https://sapeco.com.ar/images/logo.png",
-        "telephone": "+54 11 52284318",
-        "email": "sapecosa@gmail.com",
-        "foundingDate": "1994",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Vucetich 968",
-            "addressLocality": "Wilde",
-            "addressRegion": "Buenos Aires",
-            "addressCountry": "AR"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "-34.7",
-            "longitude": "-58.3"
-        },
-        "areaServed": [
+        "@graph": [
             {
-                "@type": "City",
-                "name": "Berazategui"
+                "@type": "GeneralContractor",
+                "@id": "https://sapeco.com.ar/#empresa",
+                "name": "Sapeco S.A.",
+                "alternateName": "Sapeco",
+                "slogan": "Obras públicas - Montajes industriales",
+                "description": "Empresa familiar argentina fundada en 1994, dedicada a la ejecución de redes de infraestructura: agua potable, cloaca, gas natural, pluviales, redes eléctricas de media y baja tensión, tritubo y movimiento de suelo.",
+                "url": "https://sapeco.com.ar/",
+                "logo": "https://sapeco.com.ar/images/logo.png",
+                "image": "https://sapeco.com.ar/images/og-sapeco.jpg",
+                "foundingDate": "1994",
+                "telephone": "+54 11 5228-4318",
+                "email": "sapecosa@gmail.com",
+                "priceRange": "$$",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Vucetich 968",
+                    "addressLocality": "Wilde",
+                    "addressRegion": "Buenos Aires",
+                    "postalCode": "1875",
+                    "addressCountry": "AR"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "telephone": "+54 11 5228-4318",
+                        "contactType": "sales",
+                        "areaServed": "AR",
+                        "availableLanguage": "es"
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "telephone": "+54 11 4227-6401",
+                        "contactType": "customer service",
+                        "areaServed": "AR",
+                        "availableLanguage": "es"
+                    }
+                ],
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                    "opens": "09:00",
+                    "closes": "18:00"
+                },
+                "areaServed": [
+                    "Berazategui", "Quilmes", "Hudson", "Tortugas", "Villa Elisa", "Ciudad Autónoma de Buenos Aires",
+                    "Canning", "Moreno", "Ituzaingó", "Martínez", "Claypole", "Magdalena", "Luján"
+                ],
+                "knowsAbout": [
+                    "Redes de agua potable", "Redes cloacales", "Redes de gas natural", "Plantas reguladoras de presión",
+                    "Redes eléctricas de media y baja tensión", "Desagües pluviales", "Tendido de tritubo",
+                    "Movimiento de suelo", "Electrofusión de polietileno",
+                    "Mantenimiento de redes de infraestructura", "Pozos de bombeo", "Paneles solares", "Energía solar fotovoltaica"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de infraestructura",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes de agua potable", "description": "Cañería de polietileno unida por electrofusión y fusión a tope." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes cloacales", "description": "Cañería de PVC junta segura, bocas de registro premoldeadas y pozos de bombeo." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes de gas natural", "description": "Gasoductos, redes de gas natural y plantas reguladoras de presión." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes eléctricas", "description": "Tendido eléctrico de media y baja tensión aprobado por los entes reguladores." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Redes pluviales", "description": "Desagües pluviales con cañerías de PVC o premoldeadas según proyecto." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Movimiento de suelo", "description": "Apertura de calles, entoscado, hormigón de base y cunetas." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://sapeco.com.ar/mantenimiento.html#servicio", "name": "Mantenimiento de redes", "url": "https://sapeco.com.ar/mantenimiento.html", "description": "Mantenimiento preventivo y correctivo de redes de agua, cloaca, gas, pluviales y eléctricas, pozos de bombeo y calles." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://sapeco.com.ar/energias-renovables.html#servicio", "name": "Energías renovables", "url": "https://sapeco.com.ar/energias-renovables.html", "description": "Instalación de paneles solares, sistemas con baterías, iluminación y bombeo solar." } }
+                    ]
+                }
             },
             {
-                "@type": "City",
-                "name": "Quilmes"
-            },
-            {
-                "@type": "City",
-                "name": "Hudson"
-            },
-            {
-                "@type": "City",
-                "name": "Buenos Aires"
-            }
-        ],
-        "sameAs": [
-            "https://sapeco.com.ar/"
-        ],
-        "priceRange": "$$",
-        "service": [
-            {
-                "@type": "Service",
-                "name": "Obras Públicas",
-                "description": "Infraestructura y obras civiles para proyectos públicos y privados"
-            },
-            {
-                "@type": "Service",
-                "name": "Redes de Agua Potable",
-                "description": "Instalación de redes de agua potable con cañería de polietileno"
-            },
-            {
-                "@type": "Service",
-                "name": "Redes Cloacales",
-                "description": "Ejecución de redes de cloacas con cañería de PVC"
-            },
-            {
-                "@type": "Service",
-                "name": "Redes de Gas Natural",
-                "description": "Gasoductos y redes de gas natural"
-            },
-            {
-                "@type": "Service",
-                "name": "Redes Eléctricas",
-                "description": "Tendido eléctrico de media y baja tensión"
-            },
-            {
-                "@type": "Service",
-                "name": "Montajes Industriales",
-                "description": "Montajes y obras industriales especializadas"
+                "@type": "WebSite",
+                "@id": "https://sapeco.com.ar/#sitio",
+                "url": "https://sapeco.com.ar/",
+                "name": "Sapeco S.A.",
+                "inLanguage": "es-AR",
+                "publisher": { "@id": "https://sapeco.com.ar/#empresa" }
             }
         ]
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Sapeco S.A.",
-        "url": "https://sapeco.com.ar/",
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://sapeco.com.ar/?s={search_term_string}",
-            "query-input": "required name=search_term_string"
-        }
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Sapeco S.A.",
-        "@id": "https://sapeco.com.ar/",
-        "url": "https://sapeco.com.ar/",
-        "telephone": "+54 11 52284318",
-        "email": "sapecosa@gmail.com",
-        "priceRange": "$$",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Vucetich 968",
-            "addressLocality": "Wilde",
-            "addressRegion": "Buenos Aires",
-            "postalCode": "1875",
-            "addressCountry": "AR"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "-34.7",
-            "longitude": "-58.3"
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday"
-            ],
-            "opens": "09:00",
-            "closes": "18:00"
-        }
     }
     </script>
 </head>
 
 <body>
-
     <!-- Header -->
     <header id="header">
         <div class="header-container">
-            <div class="logo-container">
-                <img src="images/logo.png" alt="Sapeco S.A." class="logo-img">
-                <h2 class="empresa-nombre" id="empresa-nombre">Sapeco S.A.</h2>
-            </div>
-            <nav class="desktop-nav">
+            <a href="/" class="logo-container" aria-label="Sapeco S.A. - Inicio">
+                <img src="images/logo.png" alt="" class="logo-img" width="109" height="111">
+                <span class="empresa-nombre">Sapeco S.A.</span>
+            </a>
+            <nav class="desktop-nav" aria-label="Principal">
                 <a href="#servicios">Servicios</a>
-                <a href="#proyectos">Proyectos</a>
+                <div class="nav-dropdown">
+                    <a href="#proyectos" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Proyectos</a>
+                    <div class="nav-submenu">
+                        <a href="energias-renovables.html">Energías Renovables</a>
+                        <a href="mantenimiento.html">Mantenimiento</a>
+                    </div>
+                </div>
                 <a href="#nosotros">Nosotros</a>
                 <a href="galeria.html">Galería</a>
                 <a href="#contacto">Contacto</a>
             </nav>
-            <button class="btn-primary desktop-only" onclick="scrollToSection('contacto')">
-                Solicitar Cotización
-            </button>
-            <button class="mobile-menu-btn" id="mobile-menu-btn">
-                <span class="material-symbols-outlined">menu</span>
+            <a class="btn-primary desktop-only" href="#contacto">Solicitar Cotización</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú" aria-controls="mobile-menu"
+                aria-expanded="false">
+                <span class="material-symbols-outlined" aria-hidden="true">menu</span>
             </button>
         </div>
     </header>
 
-    <!-- Mobile Menu (fuera del header para evitar limitaciones de contenedor) -->
     <div class="mobile-menu" id="mobile-menu">
-        <button class="mobile-menu-close" id="mobile-menu-close">
-            <span class="material-symbols-outlined">close</span>
+        <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Cerrar menú">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
         </button>
-        <nav>
+        <nav aria-label="Menú móvil">
             <a href="#servicios">Servicios</a>
             <a href="#proyectos">Proyectos</a>
+            <div class="mobile-submenu">
+                <a href="energias-renovables.html">Energías Renovables</a>
+                <a href="mantenimiento.html">Mantenimiento</a>
+            </div>
             <a href="#nosotros">Nosotros</a>
             <a href="galeria.html">Galería</a>
             <a href="#contacto">Contacto</a>
-            <button class="btn-primary" onclick="scrollToSection('contacto')">
-                Solicitar Cotización
-            </button>
+            <a class="btn-primary" href="#contacto">Solicitar Cotización</a>
         </nav>
-        <div class="mobile-menu-footer">
-            Creado por MW Studio
-        </div>
+        <div class="mobile-menu-footer">Creado por MW Studio</div>
     </div>
 
-    <!-- Hero Section -->
-    <section class="hero-section">
-        <video class="hero-video" autoplay loop muted playsinline>
-            <source src="images/nordelta.webm" type="video/webm">
-        </video>
-        <div class="hero-overlay"></div>
+    <main id="contenido">
+        <!-- Hero -->
+        <section class="hero-section">
+            <img class="hero-poster" src="images/hero/hero-nordelta-poster.webp"
+                srcset="images/hero/hero-nordelta-poster-768.webp 768w, images/hero/hero-nordelta-poster.webp 1280w"
+                sizes="100vw" alt="" width="1280" height="720"
+                fetchpriority="high" />
+            <video class="hero-video" id="hero-video" muted loop playsinline preload="none" aria-hidden="true"
+                data-src="images/hero/hero-nordelta-720.mp4"></video>
+            <div class="hero-overlay"></div>
 
-        <div class="hero-content">
-            <span class="hero-badge animate-fade-in">
-                Excelencia en Obras de infraestructura
-            </span>
-            <h1 class="hero-title animate-fade-in-up">
-                TRES DÉCADAS<br />
-                <span class="italic-text">CONSTRUYENDO</span> CONFIANZA
-            </h1>
-            <p class="hero-description animate-fade-in-up delay-200" id="hero-description">
-                Infraestructura crítica que funciona. Montajes industriales que cumplen. Obras civiles que permanecen.
-            </p>
-            <div class="hero-buttons animate-fade-in-up delay-300">
-                <button class="btn-primary large" onclick="scrollToSection('proyectos')">
-                    Ver Proyectos
-                </button>
-                <button class="btn-secondary" onclick="scrollToSection('nosotros')">
-                    Conocer Más
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="stats-section">
-        <div class="stats-container observe-animation" data-animation="animate-slide-in-bottom">
-            <div class="stats-grid" id="stats-container">
-                <!-- Stats se llenarán dinámicamente -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Quiénes Somos -->
-    <section id="nosotros">
-        <div class="section-container">
-            <div class="grid-2">
-                <div class="observe-animation" data-animation="animate-fade-in-left">
-                    <h2 class="section-title">Quiénes Somos</h2>
-                    <h3 class="section-heading">Construyendo confianza con cada estructura</h3>
-                    <p class="section-description" id="empresa-descripcion">
-                        <!-- Se llenará dinámicamente -->
-                    </p>
-                    <div class="servicios-destacados" id="empresa-servicios" style="margin-top: 1.5rem;">
-                        <!-- Se llenará dinámicamente -->
-                    </div>
+            <div class="hero-content">
+                <span class="hero-badge animate-fade-in">Excelencia en Obras de infraestructura</span>
+                <h1 class="hero-title animate-fade-in-up">
+                    TRES DÉCADAS<br />
+                    <span class="italic-text">CONSTRUYENDO</span> CONFIANZA
+                </h1>
+                <p class="hero-description animate-fade-in-up delay-200">
+                    Infraestructura crítica que funciona. Montajes industriales que cumplen. Obras civiles que permanecen.
+                </p>
+                <div class="hero-buttons animate-fade-in-up delay-300">
+                    <a class="btn-primary large" href="#proyectos">Ver Proyectos</a>
+                    <a class="btn-secondary" href="#nosotros">Conocer Más</a>
                 </div>
-                <div class="observe-animation" data-animation="animate-fade-in-right">
-                    <div class="image-container">
-                        <div class="image-wrapper">
-                            <div class="image-gradient"></div>
-                            <img class="main-image" src="images/about.jpeg" alt="Equipo de trabajo" />
-                        </div>
-                        <div class="image-badge">
-                            <div class="badge-icon">
-                                <span class="material-symbols-outlined">award_star</span>
-                            </div>
-                            <div class="badge-text">
-                                <strong>Fundada en <span id="año-fundacion">1994</span></strong>
-                                <small id="años-experiencia-text">Más de 30 años de experiencia</small>
-                            </div>
-                        </div>
+            </div>
+        </section>
+
+        <!-- Estadísticas -->
+        <section class="stats-section" aria-label="Sapeco en números">
+            <div class="stats-container observe-animation" data-animation="animate-slide-in-bottom">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="material-symbols-outlined stat-icon" aria-hidden="true">engineering</span>
+                        <p class="stat-value"><span class="counter">30</span>+</p>
+                        <p class="stat-label">Años de Experiencia</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="material-symbols-outlined stat-icon" aria-hidden="true">construction</span>
+                        <p class="stat-value"><span class="counter">2536</span>+</p>
+                        <p class="stat-label">Proyectos Completados</p>
+                    </div>
+                    <div class="stat-item bordered">
+                        <span class="material-symbols-outlined stat-icon" aria-hidden="true">verified</span>
+                        <p class="stat-value"><span class="counter">100</span>%</p>
+                        <p class="stat-label">Calidad Garantizada</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Servicios -->
-    <section class="white-bg border-y" id="servicios">
-        <div class="section-container">
-            <div class="observe-animation" data-animation="animate-fade-in-up" style="margin-bottom: 3rem;">
-                <h2 class="section-heading">Soluciones Integrales</h2>
-                <p class="section-description">Un abanico completo de servicios para grandes obras públicas y
-                    privadas, garantizando eficiencia en cada etapa.</p>
-            </div>
-            <div class="grid-3" id="servicios-container">
-                <!-- Servicios se llenarán dinámicamente -->
-            </div>
-        </div>
-    </section>
+        <!-- Quiénes somos -->
+        <section id="nosotros">
+            <div class="section-container">
+                <div class="grid-2">
+                    <div class="observe-animation" data-animation="animate-fade-in-left">
+                        <h2 class="section-title">Quiénes Somos</h2>
+                        <h3 class="section-heading">Construyendo confianza con cada estructura</h3>
+                        <p class="section-description">Somos una empresa familiar dedicada a las redes de infraestructuras</p>
 
-    <!-- Equipamiento -->
-    <section>
-        <div class="section-container">
-            <div class="observe-animation" data-animation="animate-fade-in-up"
-                style="text-align: center; margin-bottom: 3rem;">
-                <h2 class="section-heading">Capacidad Operativa</h2>
-                <p class="section-description" style="max-width: 42rem; margin: 0 auto;">Contamos con maquinarias
-                    propias modernas que nos permite autonomía y rapidez de respuesta.</p>
-            </div>
-            <div class="equipamiento-grid" id="equipamiento-container">
-                <!-- Equipamiento se llenará dinámicamente -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Proyectos / Obras -->
-    <section class="white-bg border-y" id="proyectos">
-        <div class="section-container">
-            <div class="observe-animation" data-animation="animate-fade-in-up"
-                style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; gap: 1rem;">
-                <h2 class="section-heading">Obras Realizadas</h2>
-                <span class="section-description">Las más recientes</span>
-            </div>
-
-            <!-- Filtros -->
-            <div class="filters-container observe-animation" data-animation="animate-fade-in-up" id="filtros-container">
-                <button class="filter-btn active" data-filter="all">
-                    Todas
-                </button>
-                <!-- Más filtros se agregarán dinámicamente -->
-            </div>
-
-            <div class="grid-4" id="obras-container" style="gap: 2rem;">
-                <!-- Obras se llenarán dinámicamente -->
-            </div>
-
-            <!-- Botón cargar más -->
-            <div style="text-align: center; margin-top: 3rem;">
-                <button class="btn-secondary" id="load-more-btn">
-                    Cargar más proyectos
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Clientes (Carousel) -->
-    <section style="background-color: #f9fafb; padding: 3rem 0; overflow: hidden;">
-        <div class="section-container" style="text-align: center; margin-bottom: 2rem;">
-            <h2 class="section-heading">Confían
-                en Nosotros
-            </h2>
-        </div>
-        <div class="clients-carousel" id="clientes-carousel">
-            <!-- Carousel items se llenarán dinámicamente -->
-        </div>
-    </section>
-
-
-
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="cta-container observe-animation" data-animation="animate-scale-in">
-            <div class="cta-background"
-                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAcHZvpUzFkJ2i_G4G00sfpsj__tcs0wfHOjHUw9SVkEcmQTLpip3SCXoB2QLuqx0P1CpHcp-wtXTh8WnDWK3Em-fYSzF2WCYgDy7jilD3a4cY2L89qxyw9-soXMgf5DTqnraVGzfoFrTOwWa3yh5r1ZVecfNebHO9hb-vaO8FmDZxR1N89es20pIc4U-4mFKS37ymlfh6k09pCkRa8bIXr3qR2hgkOr6QxgtiOGVg0aLB-9DvLY0aOv0ZDRSyOxUB1ReDg9HTGGsEO');">
-            </div>
-            <div class="cta-overlay"></div>
-            <div class="cta-dark-overlay"></div>
-            <div class="cta-content">
-                <div class="cta-text">
-                    <h2 class="cta-title">¿Listo para comenzar su proyecto?</h2>
-                    <p class="cta-description">Nuestro equipo de ingenieros está listo para brindarle la mejor
-                        solución técnica y económica.</p>
+                        <div class="servicios-destacados" style="margin-top: 1.5rem;">
+                            <div class="servicio-destacado">
+                                <div class="servicio-icon"><span class="material-symbols-outlined"
+                                        aria-hidden="true">engineering</span></div>
+                                <div class="servicio-text">
+                                    <h4>ING DE PRESICION</h4>
+                                    <p>Nuestro equipo se especializa en la ejecución de proyectos de infraestructura, tanto tecnicamente en la ejecución de proyectos desde 0, resolviendo las inquietudes o problematicas de nuestros clientes y la ejecución de los mismos</p>
+                                </div>
+                            </div>
+                            <div class="servicio-destacado">
+                                <div class="servicio-icon"><span class="material-symbols-outlined"
+                                        aria-hidden="true">safety_check</span></div>
+                                <div class="servicio-text">
+                                    <h4>SEGURIDAD CERTIFICADA</h4>
+                                    <p>Contamos con mas de 30 años en el rubro, con obras en actual funcionamiento que respaldan nuestro desempeño</p>
+                                </div>
+                            </div>
+                            <div class="servicio-destacado">
+                                <div class="servicio-icon"><span class="material-symbols-outlined"
+                                        aria-hidden="true">verified</span></div>
+                                <div class="servicio-text">
+                                    <h4>PROYECTOS Y APROBACIONES</h4>
+                                    <p>Tenemos la capacidad de realizar proyectos y aprobarlos en los distintos entes tales como:</p>
+                                    <div class="servicio-logos">
+                                        <img class="logo-ente" src="images/logos/edesur-sm.webp" alt="Edesur" width="270" height="64" loading="lazy" decoding="async">
+                                        <img class="logo-ente" src="images/logos/edenor-sm.webp" alt="Edenor" width="64" height="64" loading="lazy" decoding="async">
+                                        <img class="logo-ente" src="images/logos/edelap-sm.webp" alt="Edelap" width="64" height="64" loading="lazy" decoding="async">
+                                        <img class="logo-ente" src="images/logos/aysa-sm.webp" alt="AySA" width="85" height="64" loading="lazy" decoding="async">
+                                        <img class="logo-ente" src="images/logos/metrogas-sm.webp" alt="Metrogas" width="183" height="64" loading="lazy" decoding="async">
+                                        <img class="logo-ente" src="images/logos/naturgy-sm.webp" alt="Naturgy" width="115" height="64" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="observe-animation" data-animation="animate-fade-in-right">
+                        <div class="image-container">
+                            <div class="image-wrapper">
+                                <div class="image-gradient"></div>
+                                <img class="main-image" src="images/optimizadas/equipo-sapeco-obra.webp"
+                                    alt="Equipo de Sapeco S.A. trabajando en una obra de redes" width="774"
+                                    height="1032" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="image-badge">
+                                <div class="badge-icon"><span class="material-symbols-outlined"
+                                        aria-hidden="true">award_star</span></div>
+                                <div class="badge-text">
+                                    <strong>Fundada en 1994</strong>
+                                    <small>Más de 30 años de experiencia</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <button class="cta-button" onclick="scrollToSection('contacto')">
-                    Contáctenos Hoy
-                </button>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Servicios -->
+        <section class="white-bg border-y" id="servicios">
+            <div class="section-container">
+                <div class="observe-animation" data-animation="animate-fade-in-up" style="margin-bottom: 3rem;">
+                    <h2 class="section-heading">Soluciones Integrales</h2>
+                    <p class="section-description">Un abanico completo de servicios para grandes obras públicas y
+                        privadas, garantizando eficiencia en cada etapa.</p>
+                </div>
+                <div class="grid-3">
+                    <article class="card observe-animation" data-animation="animate-fade-in-up">
+                        <div class="card-icon"><span class="material-symbols-outlined" aria-hidden="true">water_drop</span></div>
+                        <h3 class="card-title">Redes de Agua Potable</h3>
+                        <p class="card-description">Instalación de redes de agua potable con cañería de polietileno unido por electrofusión y fusión a tope.</p>
+                        <ul class="card-list"><li>Polietileno clase 10</li><li>Electrofusión</li><li>Fusión a tope</li></ul>
+                    </article>
+                    <article class="card observe-animation" data-animation="animate-fade-in-up" style="animation-delay: .1s">
+                        <div class="card-icon"><span class="material-symbols-outlined" aria-hidden="true">plumbing</span></div>
+                        <h3 class="card-title">Redes Cloacales</h3>
+                        <p class="card-description">Ejecución de redes de cloacas con cañería de PVC junta segura. Especialistas en pozos de bombeo.</p>
+                        <ul class="card-list"><li>PVC junta segura</li><li>Pozos de bombeo</li></ul>
+                    </article>
+                    <article class="card observe-animation" data-animation="animate-fade-in-up" style="animation-delay: .2s">
+                        <div class="card-icon"><span class="material-symbols-outlined" aria-hidden="true">local_fire_department</span></div>
+                        <h3 class="card-title">Redes de Gas</h3>
+                        <p class="card-description">Gasoductos y redes de gas natural con provisión de materiales y accesorios.</p>
+                        <ul class="card-list"><li>Gas natural</li><li>Plantas reguladoras</li></ul>
+                    </article>
+                    <article class="card observe-animation" data-animation="animate-fade-in-up" style="animation-delay: .3s">
+                        <div class="card-icon"><span class="material-symbols-outlined" aria-hidden="true">bolt</span></div>
+                        <h3 class="card-title">Redes Eléctricas</h3>
+                        <p class="card-description">Tendido eléctrico de media y baja tensión aprobados por los entes reguladores.</p>
+                        <ul class="card-list"><li>Media y Baja Tensión</li><li>Aprobado por Entes</li></ul>
+                    </article>
+                    <article class="card observe-animation" data-animation="animate-fade-in-up" style="animation-delay: .4s">
+                        <div class="card-icon"><span class="material-symbols-outlined" aria-hidden="true">water</span></div>
+                        <h3 class="card-title">Redes Pluviales</h3>
+                        <p class="card-description">Desagües pluviales con cañerías de PVC o premoldeadas segun proyecto.</p>
+                        <ul class="card-list"><li>Cañerías PVC</li><li>Premoldeados</li></ul>
+                    </article>
+                    <article class="card observe-animation" data-animation="animate-fade-in-up" style="animation-delay: .5s">
+                        <div class="card-icon"><span class="material-symbols-outlined" aria-hidden="true">construction</span></div>
+                        <h3 class="card-title">Movimiento de Suelo</h3>
+                        <p class="card-description">Apertura de calles, entoscado, hormigón de base y cunetas.</p>
+                        <ul class="card-list"><li>Calles</li><li>Hormigón</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipamiento -->
+        <section>
+            <div class="section-container">
+                <div class="observe-animation" data-animation="animate-fade-in-up"
+                    style="text-align: center; margin-bottom: 3rem;">
+                    <h2 class="section-heading">Capacidad Operativa</h2>
+                    <p class="section-description" style="max-width: 42rem; margin: 0 auto;">Contamos con maquinarias
+                        propias modernas que nos permite autonomía y rapidez de respuesta.</p>
+                </div>
+                <div class="equipamiento-grid">
+                    <figure class="equipo-item observe-animation" data-animation="animate-scale-in">
+                        <img src="images/optimizadas/excavadora-john-deere.webp" alt="Excavadora John Deere de Sapeco en obra" width="800" height="450" loading="lazy" decoding="async" />
+                    </figure>
+                    <figure class="equipo-item observe-animation" data-animation="animate-scale-in">
+                        <img src="images/optimizadas/minicargadora-obra.webp" alt="Minicargadora de Sapeco trabajando en una obra" width="800" height="600" loading="lazy" decoding="async" />
+                    </figure>
+                    <figure class="equipo-item observe-animation" data-animation="animate-scale-in">
+                        <img src="images/optimizadas/camion-de-obra.webp" alt="Camión de obra de Sapeco" width="600" height="1067" loading="lazy" decoding="async" />
+                    </figure>
+                    <figure class="equipo-item observe-animation" data-animation="animate-scale-in">
+                        <img src="images/optimizadas/rollo-polietileno-obra.webp" alt="Rollo de cañería de polietileno en obra" width="600" height="1067" loading="lazy" decoding="async" />
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Obras -->
+        <section class="white-bg border-y" id="proyectos">
+            <div class="section-container">
+                <div class="observe-animation" data-animation="animate-fade-in-up"
+                    style="display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 2rem; gap: 1rem;">
+                    <h2 class="section-heading">Obras Realizadas</h2>
+                    <span class="section-description">Las más recientes</span>
+                </div>
+
+                <div class="filters-container" id="filtros-container" role="group" aria-label="Filtrar obras por zona">
+                    <button type="button" class="filter-btn active" data-filter="all">Todas</button>
+                    <button type="button" class="filter-btn" data-filter="Hudson">Hudson</button>
+                    <button type="button" class="filter-btn" data-filter="Tortugas">Tortugas</button>
+                    <button type="button" class="filter-btn" data-filter="Buenos Aires">Buenos Aires</button>
+                    <button type="button" class="filter-btn" data-filter="Villa Elisa">Villa Elisa</button>
+                    <button type="button" class="filter-btn" data-filter="CABA">CABA</button>
+                </div>
+
+                <div class="grid-4" id="obras-container" style="gap: 2rem;">
+                <article class="obra-card" data-ubicacion="Hudson" data-obra="puerto-nizuc-etapa-dos" id="obra-puerto-nizuc-etapa-dos">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-puerto-nizuc.webp" alt="Obra Puerto Nizuc - Ejecución Etapa Dos en Hudson ejecutada por Sapeco S.A." width="800" height="450" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-badge">En Curso</span>
+                        <span class="obra-location">Hudson</span>
+                        <h3 class="obra-title">Puerto Nizuc - Ejecución Etapa Dos</h3>
+                        <p class="obra-period">2024-Actualidad</p>
+                        <p class="obra-description">Red de Agua</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="puerto-nizuc-etapa-dos" aria-label="Ver detalle de la obra Puerto Nizuc - Ejecución Etapa Dos">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="Tortugas" data-obra="azurra-tortugas" id="obra-azurra-tortugas">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-azurra-tortugas.webp" alt="Obra Azurra Tortugas en Tortugas ejecutada por Sapeco S.A." width="800" height="1195" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-badge">En Curso</span>
+                        <span class="obra-location">Tortugas</span>
+                        <h3 class="obra-title">Azurra Tortugas</h3>
+                        <p class="obra-period">2021-Actualidad</p>
+                        <p class="obra-description">Red de Agua • Red de Cloaca</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="azurra-tortugas" aria-label="Ver detalle de la obra Azurra Tortugas">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="Buenos Aires" data-obra="verona-lonja" id="obra-verona-lonja">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-verona-lonja.webp" alt="Obra Verona - La Lonja en Buenos Aires ejecutada por Sapeco S.A." width="800" height="508" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-badge">En Curso</span>
+                        <span class="obra-location">Buenos Aires</span>
+                        <h3 class="obra-title">Verona - La Lonja</h3>
+                        <p class="obra-period">2025 - Actualidad</p>
+                        <p class="obra-description">Infraestructura integral</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="verona-lonja" aria-label="Ver detalle de la obra Verona - La Lonja">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="Villa Elisa" data-obra="fincas-don-victor" id="obra-fincas-don-victor">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-fincas-donvictor.webp" alt="Obra Fincas Don Victor en Villa Elisa ejecutada por Sapeco S.A." width="450" height="600" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Villa Elisa</span>
+                        <h3 class="obra-title">Fincas Don Victor</h3>
+                        <p class="obra-period">2021-2022</p>
+                        <p class="obra-description">Movimiento de suelo y calles • Red de Agua</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="fincas-don-victor" aria-label="Ver detalle de la obra Fincas Don Victor">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="CABA" data-obra="parque-de-la-innovacion" id="obra-parque-de-la-innovacion">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-parque-innovacion.webp" alt="Obra Parque de la Innovación en CABA ejecutada por Sapeco S.A." width="320" height="180" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">CABA</span>
+                        <h3 class="obra-title">Parque de la Innovación</h3>
+                        <p class="obra-period">2021-2022</p>
+                        <p class="obra-description">Movimiento de suelo y calles • Red de Cloaca</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="parque-de-la-innovacion" aria-label="Ver detalle de la obra Parque de la Innovación">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="Berazategui" data-obra="poligono-21" id="obra-poligono-21">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-poligono-21.webp" alt="Obra Polígono 21 en Berazategui ejecutada por Sapeco S.A." width="512" height="512" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Berazategui</span>
+                        <h3 class="obra-title">Polígono 21</h3>
+                        <p class="obra-period">2020-2021</p>
+                        <p class="obra-description">Movimiento de suelo y calles • Red Eléctrica</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="poligono-21" aria-label="Ver detalle de la obra Polígono 21">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="Villa 31 Buenos Aires" data-obra="barrio-iby-ypf" id="obra-barrio-iby-ypf">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-barrio-iby.webp" alt="Obra Barrio IBY (YPF) en Villa 31 Buenos Aires ejecutada por Sapeco S.A." width="800" height="534" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Villa 31 Buenos Aires</span>
+                        <h3 class="obra-title">Barrio IBY (YPF)</h3>
+                        <p class="obra-period">2019-2020</p>
+                        <p class="obra-description">Red de Agua • Red de Cloaca</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="barrio-iby-ypf" aria-label="Ver detalle de la obra Barrio IBY (YPF)">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card" data-ubicacion="Hudson" data-obra="puerto-nizuc-etapa-comercial" id="obra-puerto-nizuc-etapa-comercial">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-puerto-nizuc.webp" alt="Obra Puerto Nizuc - Ejecución Etapa Comercial en Hudson ejecutada por Sapeco S.A." width="800" height="450" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Hudson</span>
+                        <h3 class="obra-title">Puerto Nizuc - Ejecución Etapa Comercial</h3>
+                        <p class="obra-period">2022-2023</p>
+                        <p class="obra-description">Red de Agua</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="puerto-nizuc-etapa-comercial" aria-label="Ver detalle de la obra Puerto Nizuc - Ejecución Etapa Comercial">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card is-hidden" data-ubicacion="Berazategui" data-obra="greenville-media-tension" id="obra-greenville-media-tension">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-greenville.webp" alt="Obra Greenville en Berazategui ejecutada por Sapeco S.A." width="800" height="533" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Berazategui</span>
+                        <h3 class="obra-title">Greenville</h3>
+                        <p class="obra-period">2019-2020</p>
+                        <p class="obra-description">Red Eléctrica y Telefonía</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="greenville-media-tension" aria-label="Ver detalle de la obra Greenville">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card is-hidden" data-ubicacion="Canning" data-obra="barrio-santa-clara" id="obra-barrio-santa-clara">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-santa-clara.webp" alt="Obra Barrio Santa Clara en Canning ejecutada por Sapeco S.A." width="800" height="600" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Canning</span>
+                        <h3 class="obra-title">Barrio Santa Clara</h3>
+                        <p class="obra-period">2016-2017</p>
+                        <p class="obra-description">Red de Cloacas • Red de Agua</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="barrio-santa-clara" aria-label="Ver detalle de la obra Barrio Santa Clara">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card is-hidden" data-ubicacion="Berazategui" data-obra="barrio-las-golondrinas" id="obra-barrio-las-golondrinas">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-las-golondrinas.webp" alt="Obra Barrio Las Golondrinas en Berazategui ejecutada por Sapeco S.A." width="800" height="454" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Berazategui</span>
+                        <h3 class="obra-title">Barrio Las Golondrinas</h3>
+                        <p class="obra-period">2013-2015</p>
+                        <p class="obra-description">Red de Cloacas • Red de Agua</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="barrio-las-golondrinas" aria-label="Ver detalle de la obra Barrio Las Golondrinas">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card is-hidden" data-ubicacion="Quilmes" data-obra="nuevo-quilmes" id="obra-nuevo-quilmes">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-nuevo-quilmes.webp" alt="Obra Nuevo Quilmes en Quilmes ejecutada por Sapeco S.A." width="739" height="415" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-location">Quilmes</span>
+                        <h3 class="obra-title">Nuevo Quilmes</h3>
+                        <p class="obra-period">2010-2012</p>
+                        <p class="obra-description">Red de Cloacas • Red de Agua</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="nuevo-quilmes" aria-label="Ver detalle de la obra Nuevo Quilmes">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                <article class="obra-card is-hidden" data-ubicacion="Quilmes" data-obra="nuevo-quilmes-2" id="obra-nuevo-quilmes-2">
+                    <div class="obra-image-container">
+                        <img class="obra-image" src="images/optimizadas/obra-nuevo-quilmes-2.webp" alt="Obra Nuevo Quilmes 2 en Quilmes ejecutada por Sapeco S.A." width="420" height="280" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="obra-overlay">
+                        <span class="obra-badge">En Curso</span>
+                        <span class="obra-location">Quilmes</span>
+                        <h3 class="obra-title">Nuevo Quilmes 2</h3>
+                        <p class="obra-period">2025-Actualidad</p>
+                        <p class="obra-description">Agua Potable • Red de Cloaca</p>
+                        <button type="button" class="obra-detalle-btn" data-obra="nuevo-quilmes-2" aria-label="Ver detalle de la obra Nuevo Quilmes 2">Ver detalle <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+                    </div>
+                </article>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button type="button" class="btn-secondary" id="load-more-btn">Cargar más proyectos</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clientes -->
+        <section class="clientes-section" aria-labelledby="clientes-titulo">
+            <div class="section-container" style="text-align: center; margin-bottom: 2rem;">
+                <h2 class="section-heading" id="clientes-titulo">Confían en Nosotros</h2>
+            </div>
+            <div class="clients-carousel">
+                <ul class="carousel-track" id="carousel-track">
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/aysa.webp" alt="AySA" class="cliente-logo" width="300" height="225" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/metrogas.webp" alt="Metrogas" class="cliente-logo" width="380" height="133" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/edesur.webp" alt="Edesur" class="cliente-logo" width="500" height="119" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/edenor.webp" alt="Edenor" class="cliente-logo" width="280" height="280" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/edelap.webp" alt="Edelap" class="cliente-logo" width="256" height="256" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/naturgy.webp" alt="Naturgy" class="cliente-logo" width="500" height="278" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/ypf.webp" alt="YPF" class="cliente-logo" width="225" height="225" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/telecom.webp" alt="Telecom" class="cliente-logo" width="300" height="168" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/berazategui.webp" alt="Municipalidad de Berazategui" class="cliente-logo" width="225" height="225" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/las_golondrinas.webp" alt="Barrio Las Golondrinas" class="cliente-logo" width="451" height="112" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/los_troncos.webp" alt="Los Troncos" class="cliente-logo" width="315" height="160" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/hudson_pak.webp" alt="Hudson Park" class="cliente-logo" width="176" height="176" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/parque_innovacion.webp" alt="Parque de la Innovación" class="cliente-logo" width="289" height="174" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/puerto_nizuc.webp" alt="Puerto Nizuc" class="cliente-logo" width="225" height="225" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/azurra_tortugas.webp" alt="Azurra Tortugas" class="cliente-logo" width="225" height="225" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/nuevo_quilmes.webp" alt="Nuevo Quilmes" class="cliente-logo" width="240" height="210" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/greenville.webp" alt="Greenville" class="cliente-logo" width="225" height="225" loading="lazy" decoding="async"></div></li>
+                    <li class="cliente-slide"><div class="cliente-logo-container"><img src="images/logos/fincas_don_victor.webp" alt="Fincas Don Victor" class="cliente-logo" width="373" height="280" loading="lazy" decoding="async"></div></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="cta-container observe-animation" data-animation="animate-scale-in">
+                <img class="cta-background" src="images/optimizadas/excavadora-john-deere.webp" alt="" width="800"
+                    height="450" loading="lazy" decoding="async" />
+                <div class="cta-overlay"></div>
+                <div class="cta-dark-overlay"></div>
+                <div class="cta-content">
+                    <div class="cta-text">
+                        <h2 class="cta-title">¿Listo para comenzar su proyecto?</h2>
+                        <p class="cta-description">Nuestro equipo de ingenieros está listo para brindarle la mejor
+                            solución técnica y económica.</p>
+                    </div>
+                    <a class="cta-button" href="#contacto">Contáctenos Hoy</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer / Contacto -->
     <footer id="contacto">
@@ -418,37 +615,46 @@
             <div class="footer-grid">
                 <div>
                     <div class="footer-brand">
-                        <img src="images/logo.png" alt="Sapeco S.A." class="logo-img">
-                        <span id="footer-nombre" class="empresa-nombre" style="color: white;">Sapeco S.A.</span>
+                        <img src="images/logo.png" alt="" class="logo-img" width="109" height="111" loading="lazy">
+                        <span class="empresa-nombre" style="color: white;">Sapeco S.A.</span>
                     </div>
-                    <p class="footer-description" id="footer-descripcion">
-                        Ingeniería sólida para un futuro industrial. Comprometidos con la calidad, la
-                        seguridad y el medio ambiente.
-                    </p>
+                    <p class="footer-description">Ingeniería sólida para un futuro industrial. Comprometidos con la calidad, la
+                        seguridad y el medio ambiente.</p>
                 </div>
                 <div>
-                    <h4 class="footer-title">Servicios</h4>
-                    <ul class="footer-list" id="footer-servicios">
-                        <!-- Se llenará dinámicamente -->
+                    <h2 class="footer-title">Servicios</h2>
+                    <ul class="footer-list">
+                        <li><a href="#servicios">Obras de Infraestructura</a></li>
+                        <li><a href="#servicios">Agua</a></li>
+                        <li><a href="#servicios">Cloaca</a></li>
+                        <li><a href="#servicios">Gas</a></li>
+                        <li><a href="#servicios">Telefonía</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="footer-title">Contacto</h4>
-                    <ul class="footer-contact" id="footer-contacto">
-                        <!-- Se llenará dinámicamente -->
-                    </ul>
+                    <h2 class="footer-title">Contacto</h2>
+                    <address>
+                        <ul class="footer-contact">
+                            <li><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>Vucetich 968 – Wilde</span></li>
+                            <li><span class="material-symbols-outlined" aria-hidden="true">mail</span><a href="mailto:sapecosa@gmail.com">sapecosa@gmail.com</a></li>
+                            <li><span class="material-symbols-outlined" aria-hidden="true">call</span><a href="tel:+541152284318">+54 11 52284318</a></li>
+                            <li><span class="material-symbols-outlined" aria-hidden="true">phone</span><span>4227-6401 (Oficina)</span></li>
+                        </ul>
+                    </address>
                 </div>
                 <div>
-                    <h4 class="footer-title">Referencias Bancarias</h4>
-                    <div class="footer-description" id="footer-bancarias">
-                        <!-- Se llenará dinámicamente -->
+                    <h2 class="footer-title">Referencias Bancarias</h2>
+                    <div class="footer-description">
+                        <p><strong>Banco:</strong> Banco Francés</p>
+                        <p><strong>Sucursal:</strong> Quilmes - 109</p>
+                        <p><strong>Cuenta:</strong> 109 - 1645-8</p>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p class="footer-copyright">© <span id="current-year">2024</span> <span id="copyright-nombre">Sapeco
-                        S.A.</span> Todos los derechos reservados. | Powered by <a href="https://mwstudiodigital.com"
-                        target="_blank" style="color: inherit; text-decoration: underline;">MWStudio</a></p>
+                <p class="footer-copyright">© <span id="current-year">2026</span> Sapeco S.A. Todos los derechos
+                    reservados. | Powered by <a href="https://mwstudiodigital.com" target="_blank" rel="noopener"
+                        style="color: inherit; text-decoration: underline;">MWStudio</a></p>
                 <div class="footer-links">
                     <a href="#">Política de Privacidad</a>
                     <a href="#">Términos y Condiciones</a>
@@ -457,22 +663,18 @@
         </div>
     </footer>
 
-    <!-- Modal para detalle de obra -->
-    <div class="modal hidden" id="obra-modal">
-        <div class="modal-backdrop" onclick="closeModal()"></div>
+    <!-- Modal de obra -->
+    <div class="modal hidden" id="obra-modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+        <div class="modal-backdrop" data-cerrar-modal></div>
         <div class="modal-content">
-            <button class="modal-close" onclick="closeModal()">
-                <span class="material-symbols-outlined">close</span>
+            <button type="button" class="modal-close" data-cerrar-modal aria-label="Cerrar">
+                <span class="material-symbols-outlined" aria-hidden="true">close</span>
             </button>
-            <div id="modal-content">
-                <!-- Contenido del modal se llenará dinámicamente -->
-            </div>
+            <div id="modal-content"></div>
         </div>
     </div>
 
-    <!-- Scripts -->
-    <!-- <script src="data.js"></script> -->
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
 </body>
 
 </html>

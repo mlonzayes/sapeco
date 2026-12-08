@@ -1,28 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-    <!-- Página Principal -->
     <url>
         <loc>https://sapeco.com.ar/</loc>
-        <lastmod>2026-02-19</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>1.0</priority>
-        <image:image>
-            <image:loc>https://sapeco.com.ar/images/logo.png</image:loc>
-            <image:title>Sapeco S.A. - Obras Públicas y Montajes Industriales</image:title>
-            <image:caption>Empresa argentina líder en obras públicas, montajes industriales y construcción</image:caption>
-        </image:image>
+        <lastmod>2026-11-09</lastmod>
+        <image:image><image:loc>https://sapeco.com.ar/images/og-sapeco.jpg</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/camion-de-obra.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/equipo-sapeco-obra.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/excavadora-john-deere.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/minicargadora-obra.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-azurra-tortugas.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-barrio-iby.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-fincas-donvictor.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-greenville.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-las-golondrinas.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-nuevo-quilmes-2.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-nuevo-quilmes.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-parque-innovacion.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-puerto-nizuc.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-santa-clara.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/obra-verona-lonja.webp</image:loc></image:image>
+        <image:image><image:loc>https://sapeco.com.ar/images/optimizadas/rollo-polietileno-obra.webp</image:loc></image:image>
     </url>
-
-    <!-- Galería -->
+    <url>
+        <loc>https://sapeco.com.ar/energias-renovables.html</loc>
+        <lastmod>2026-11-09</lastmod>
+    </url>
+    <url>
+        <loc>https://sapeco.com.ar/mantenimiento.html</loc>
+        <lastmod>2026-11-09</lastmod>
+    </url>
     <url>
         <loc>https://sapeco.com.ar/galeria.html</loc>
-        <lastmod>2026-02-19</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
+        <lastmod>2026-11-09</lastmod>
     </url>
-
-
-
 </urlset>

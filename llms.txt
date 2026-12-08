@@ -1,43 +1,67 @@
 # Sapeco S.A.
 
-> Sapeco S.A. es una empresa argentina fundada en 1994, especializada en obras públicas, montajes industriales, construcción civil e instalaciones electromecánicas. Con más de 30 años de experiencia, operamos en todo el territorio argentino con maquinaria propia y un equipo de profesionales altamente calificados.
+> Sapeco S.A. es una empresa familiar argentina, fundada en 1994, dedicada a las redes de infraestructura: agua potable, cloaca, gas natural, pluviales, redes eléctricas de media y baja tensión, tritubo y movimiento de suelo. Realiza obras públicas y privadas (estas últimas son su ámbito natural de trabajo) en la Ciudad de Buenos Aires y el conurbano bonaerense. Sede: Vucetich 968, Wilde, provincia de Buenos Aires.
 
-## Información General
+## Datos de la empresa
 
-- **Razón social**: Sapeco S.A.
-- **Sitio web**: https://sapeco.com.ar
-- **País**: Argentina
-- **Fundación**: 1994
-- **Industria**: Construcción, Ingeniería Civil, Montajes Industriales
-- **Idioma principal**: Español
+- Razón social: Sapeco S.A.
+- Lema: Obras Públicas - Montajes Industriales
+- Fundación: 1994 (más de 30 años de experiencia)
+- Proyectos completados: más de 2.500
+- Dirección: Vucetich 968 – Wilde, provincia de Buenos Aires, Argentina
+- Teléfono celular: +54 11 52284318
+- Teléfono de oficina: 4227-6401
+- Email: sapecosa@gmail.com
+- Sitio web: https://sapeco.com.ar/
 
 ## Servicios
 
-Sapeco S.A. ofrece soluciones integrales de ingeniería y construcción:
+- Redes de agua potable: cañería de polietileno unida por electrofusión y fusión a tope (polietileno clase 10).
+- Redes cloacales: cañería de PVC junta segura; especialistas en pozos de bombeo.
+- Redes de gas: gasoductos y redes de gas natural con provisión de materiales y accesorios; plantas reguladoras de presión.
+- Redes eléctricas: tendido eléctrico de media y baja tensión aprobado por los entes reguladores.
+- Redes pluviales: desagües pluviales con cañerías de PVC o premoldeadas según proyecto.
+- Movimiento de suelo: apertura de calles, entoscado, hormigón de base y cunetas.
+- Telefonía y tendido de tritubo.
+- Energías renovables: instalación de paneles solares (fotovoltaicos), conexión a la red, sistemas con baterías, iluminación solar, bombeo solar y mantenimiento.
+- Mantenimiento: mantenimiento preventivo y correctivo de redes de agua potable, cloaca, gas natural (incluidas plantas reguladoras), pluviales y eléctricas, pozos de bombeo y calles, para barrios privados, consorcios, empresas e industrias.
 
-- **Obras Públicas**: Infraestructura vial, puentes, redes de agua y saneamiento, obras hidráulicas, urbanización.
-- **Montajes Industriales**: Montaje de estructuras metálicas, instalaciones electromecánicas, piping y cañerías, montaje de equipos y maquinaria.
-- **Obras Civiles**: Edificios comerciales e industriales, naves industriales, remodelaciones, obras de hormigón armado.
-- **Instalaciones Electromecánicas**: Instalaciones eléctricas MT/BT, sistemas de bombeo, climatización industrial, automatización y control.
-- **Mantenimiento Industrial**: Paradas de planta programadas, mantenimiento preventivo y correctivo, inspecciones técnicas.
-- **Ingeniería y Consultoría**: Estudios de factibilidad, proyectos ejecutivos, dirección técnica de obra.
+## Proyectos y aprobaciones
 
-## Capacidad Operativa
+Sapeco realiza proyectos y los aprueba ante los distintos entes: Edesur, Edenor, Edelap, AySA, Metrogas y Naturgy.
 
-Sapeco cuenta con un parque de maquinarias propias que incluye equipos de movimiento de suelos, grúas y maquinaria especializada para montajes industriales, lo que garantiza autonomía y rapidez de respuesta.
+Comitentes: organismos públicos y consorcios vecinales con supervisión de organismos públicos, además de desarrolladores de barrios privados.
 
-## Valores
+## Obras destacadas
 
-Seguridad, calidad y compromiso son los pilares fundamentales de la empresa. Sapeco se compromete con plazos, presupuestos y la satisfacción de sus clientes.
+- Puerto Nizuc (Hudson): etapa comercial 2022-2023 y etapa dos 2024-actualidad; red de agua de unos 4.600 m en polietileno unido por electrofusión.
+- Azurra Tortugas (Tortugas), 2021-actualidad: redes de agua y cloaca (9.490 m cada una), red eléctrica de iluminación y tritubo.
+- Verona - La Lonja (Buenos Aires), 2025-actualidad: infraestructura integral.
+- Nuevo Quilmes 2 (Quilmes), 2025-actualidad: agua potable y red de cloaca.
+- Fincas Don Victor (Villa Elisa), 2021-2022: calles, agua, cloaca, pluvial, red eléctrica y tritubo.
+- Parque de la Innovación (CABA), 2021-2022: calles, cloaca y agua.
+- Polígono 21 (Berazategui), 2020-2021: calles, red eléctrica, agua y cloaca.
+- Barrio IBY - YPF (Villa 31, Buenos Aires), 2019-2020: agua, cloaca, pluvial, red eléctrica y tritubo.
+- Greenville (Berazategui), 2019-2020: red eléctrica y telefonía, cámaras transformadoras.
+- Barrio Santa Clara (Canning), 2016-2017: redes de cloaca y agua de 11.750 m.
+- Barrio Las Golondrinas (Berazategui), 2013-2015: cloaca y agua (4.200 m), gas natural (7.200 m) y red eléctrica de media y baja tensión (7.000 m).
+- Nuevo Quilmes (Quilmes), 2010-2012: redes de cloaca y agua de 11.000 m.
 
-## Páginas del Sitio
+## Zonas de trabajo
 
-- [Página Principal](https://sapeco.com.ar/)
-- [Nosotros](https://sapeco.com.ar/nosotros.html)
+Berazategui, Quilmes, Hudson, Tortugas, Villa Elisa, CABA, Villa 31, Canning, Moreno, Ituzaingó, Martínez, Claypole, Magdalena y Luján.
 
+## Capacidad operativa
 
-## Contacto
+Maquinaria propia: excavadora John Deere, minicargadora, camiones de obra, tanque aguatero de 3000 litros, nivel óptico Petax, generadores trifásicos y monofásicos y bombas Flygt.
 
-- **Email**: info@sapeco.com.ar
-- **Ubicación**: Buenos Aires, Argentina
-- **Horario**: Lunes a Viernes, 8:00 - 17:00 hs
+## Clientes y desarrollos
+
+AySA, Metrogas, Edesur, Edenor, Edelap, Naturgy, YPF, Telecom, Municipalidad de Berazategui, Las Golondrinas, Los Troncos, Hudson Park, Parque de la Innovación, Puerto Nizuc, Azurra Tortugas, Nuevo Quilmes, Greenville y Fincas Don Victor.
+
+## Páginas
+
+- [Inicio](https://sapeco.com.ar/): servicios, obras realizadas, capacidad operativa y contacto.
+- [Energías Renovables](https://sapeco.com.ar/energias-renovables.html): paneles solares y servicios de energía solar.
+- [Mantenimiento](https://sapeco.com.ar/mantenimiento.html): mantenimiento de redes de agua, cloaca, gas, pluviales y eléctricas, pozos de bombeo y calles.
+- [Galería](https://sapeco.com.ar/galeria.html): fotos y videos de obras.

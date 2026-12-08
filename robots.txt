@@ -1,106 +1,36 @@
-# ============================================
-# robots.txt - Sapeco S.A.
-# https://sapeco.com.ar
-# ============================================
+# robots.txt - Sapeco S.A. - https://sapeco.com.ar
 
-# Reglas generales
 User-agent: *
 Allow: /
 Disallow: /.git/
-Disallow: /.github/
+Disallow: /.claude/
+Disallow: /test.html
+Disallow: /404.html
 
-# Google Search
+# Buscadores y asistentes de IA (permitidos para que puedan citar el sitio)
 User-agent: Googlebot
-Allow: /
-Crawl-delay: 5
-
-User-agent: Googlebot-Image
-Allow: /images/
-Allow: /assets/
-
-# Bing Search
 User-agent: Bingbot
-Allow: /
-Crawl-delay: 5
-
-# Yandex
-User-agent: Yandex
-Allow: /
-Crawl-delay: 10
-
-# DuckDuckGo
-User-agent: DuckDuckBot
-Allow: /
-
-# Baidu
-User-agent: Baiduspider
-Allow: /
-Crawl-delay: 10
-
-# Yahoo
-User-agent: Slurp
-Allow: /
-Crawl-delay: 10
-
-# ============================================
-# AI / LLM Bots - PERMITIDOS
-# ============================================
-
-# OpenAI (ChatGPT)
-User-agent: GPTBot
-Allow: /
-
-# Google AI (Gemini)
 User-agent: Google-Extended
-Allow: /
-
-# Anthropic (Claude)
-User-agent: anthropic-ai
-Allow: /
-
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-# Perplexity AI
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: PerplexityBot
-Allow: /
-
-# Meta AI
-User-agent: FacebookBot
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
-
-# Cohere AI
-User-agent: cohere-ai
-Allow: /
-
-# Apple Intelligence
+User-agent: Perplexity-User
+User-agent: Applebot
 User-agent: Applebot-Extended
-Allow: /
-
-# Common Crawl (usado por muchos LLMs para entrenamiento)
+User-agent: meta-externalagent
 User-agent: CCBot
 Allow: /
+Disallow: /test.html
 
-# ============================================
-# Bloquear bots de scraping no deseado
-# ============================================
+# Scrapers de SEO no deseados
 User-agent: AhrefsBot
-Disallow: /
-
 User-agent: SemrushBot
-Disallow: /
-
 User-agent: MJ12bot
-Disallow: /
-
 User-agent: DotBot
 Disallow: /
 
-# Sitemap
 Sitemap: https://sapeco.com.ar/sitemap.xml
