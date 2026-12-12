@@ -12,6 +12,7 @@
 - Teléfono celular: +54 11 52284318
 - Teléfono de oficina: 4227-6401
 - Email: sapecosa@gmail.com
+- Horario de atención: lunes a viernes de 9 a 18 h
 - Sitio web: https://sapeco.com.ar/
 
 ## Servicios
@@ -34,18 +35,18 @@ Comitentes: organismos públicos y consorcios vecinales con supervisión de orga
 
 ## Obras destacadas
 
-- Puerto Nizuc (Hudson): etapa comercial 2022-2023 y etapa dos 2024-actualidad; red de agua de unos 4.600 m en polietileno unido por electrofusión.
-- Azurra Tortugas (Tortugas), 2021-actualidad: redes de agua y cloaca (9.490 m cada una), red eléctrica de iluminación y tritubo.
-- Verona - La Lonja (Buenos Aires), 2025-actualidad: infraestructura integral.
-- Nuevo Quilmes 2 (Quilmes), 2025-actualidad: agua potable y red de cloaca.
-- Fincas Don Victor (Villa Elisa), 2021-2022: calles, agua, cloaca, pluvial, red eléctrica y tritubo.
-- Parque de la Innovación (CABA), 2021-2022: calles, cloaca y agua.
-- Polígono 21 (Berazategui), 2020-2021: calles, red eléctrica, agua y cloaca.
-- Barrio IBY - YPF (Villa 31, Buenos Aires), 2019-2020: agua, cloaca, pluvial, red eléctrica y tritubo.
-- Greenville (Berazategui), 2019-2020: red eléctrica y telefonía, cámaras transformadoras.
-- Barrio Santa Clara (Canning), 2016-2017: redes de cloaca y agua de 11.750 m.
-- Barrio Las Golondrinas (Berazategui), 2013-2015: cloaca y agua (4.200 m), gas natural (7.200 m) y red eléctrica de media y baja tensión (7.000 m).
-- Nuevo Quilmes (Quilmes), 2010-2012: redes de cloaca y agua de 11.000 m.
+- [Puerto Nizuc (Hudson)](https://sapeco.com.ar/obras.html#obra-puerto-nizuc-etapa-dos): etapa comercial 2022-2023 y etapa dos 2024-actualidad; red de agua de unos 4.600 m en polietileno unido por electrofusión.
+- [Azurra Tortugas (Tortugas)](https://sapeco.com.ar/obras.html#obra-azurra-tortugas), 2021-actualidad: redes de agua y cloaca (9.490 m cada una), red eléctrica de iluminación y tritubo.
+- [Verona - La Lonja (Buenos Aires)](https://sapeco.com.ar/obras.html#obra-verona-lonja), 2025-actualidad: infraestructura integral.
+- [Nuevo Quilmes 2 (Quilmes)](https://sapeco.com.ar/obras.html#obra-nuevo-quilmes-2), 2025-actualidad: agua potable y red de cloaca.
+- [Fincas Don Victor (Villa Elisa)](https://sapeco.com.ar/obras.html#obra-fincas-don-victor), 2021-2022: calles, agua, cloaca, pluvial, red eléctrica y tritubo.
+- [Parque de la Innovación (CABA)](https://sapeco.com.ar/obras.html#obra-parque-de-la-innovacion), 2021-2022: calles, cloaca y agua.
+- [Polígono 21 (Berazategui)](https://sapeco.com.ar/obras.html#obra-poligono-21), 2020-2021: calles, red eléctrica, agua y cloaca.
+- [Barrio IBY - YPF (Villa 31, Buenos Aires)](https://sapeco.com.ar/obras.html#obra-barrio-iby-ypf), 2019-2020: agua, cloaca, pluvial, red eléctrica y tritubo.
+- [Greenville (Berazategui)](https://sapeco.com.ar/obras.html#obra-greenville-media-tension), 2019-2020: red eléctrica y telefonía, cámaras transformadoras.
+- [Barrio Santa Clara (Canning)](https://sapeco.com.ar/obras.html#obra-barrio-santa-clara), 2016-2017: redes de cloaca y agua de 11.750 m.
+- [Barrio Las Golondrinas (Berazategui)](https://sapeco.com.ar/obras.html#obra-barrio-las-golondrinas), 2013-2015: cloaca y agua (4.200 m), gas natural (7.200 m) y red eléctrica de media y baja tensión (7.000 m).
+- [Nuevo Quilmes (Quilmes)](https://sapeco.com.ar/obras.html#obra-nuevo-quilmes), 2010-2012: redes de cloaca y agua de 11.000 m.
 
 ## Zonas de trabajo
 
@@ -62,6 +63,9 @@ AySA, Metrogas, Edesur, Edenor, Edelap, Naturgy, YPF, Telecom, Municipalidad de 
 ## Páginas
 
 - [Inicio](https://sapeco.com.ar/): servicios, obras realizadas, capacidad operativa y contacto.
+- [Obras](https://sapeco.com.ar/obras.html): obras realizadas por zona, con detalle de cada una.
 - [Energías Renovables](https://sapeco.com.ar/energias-renovables.html): paneles solares y servicios de energía solar.
 - [Mantenimiento](https://sapeco.com.ar/mantenimiento.html): mantenimiento de redes de agua, cloaca, gas, pluviales y eléctricas, pozos de bombeo y calles.
 - [Galería](https://sapeco.com.ar/galeria.html): fotos y videos de obras.
+
+Última actualización: 2026-12-12

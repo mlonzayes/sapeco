@@ -2825,3 +2825,6 @@ footer address {
 .mobile-menu .mobile-submenu a[aria-current="page"] {
     color: var(--accent);
 }
+
+/* Página de obras: espacio para el header fijo */
+.obras-pagina { padding-top: 9rem; }
